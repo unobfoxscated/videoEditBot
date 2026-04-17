@@ -1,6 +1,6 @@
 # Discord Bot that edits videos and sometimes photos. [super old code lol]
 until the main one gets updated i would opt for this fork, removed some sketchy bits =)
-this fork https://github.com/DevelopCMD/videoeditbot-portable is also recommended
+ this fork https://github.com/DevelopCMD/videoeditbot-portable is also recommended
 
 ## steps for smarterer people:
 - install main reqs below
